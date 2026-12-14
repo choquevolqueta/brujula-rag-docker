@@ -1,0 +1,63 @@
+# --- Entornos virtuales ---
+venv/
+.venv/
+env/
+frontend/.venv/
+
+# --- Secretos (nunca se suben) ---
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+credenciales.json
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+.installed.cfg
+
+# --- Pruebas y calidad ---
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.tox/
+
+# --- RAG / runtime ---
+chroma_db/
+logs/
+*.jsonl
+!docs/**/*.jsonl
+*.log
+*.db
+*.sqlite3
+
+# --- Docker local ---
+compose.override.yml
+
+# --- IDE / sistema operativo ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Notebooks ---
+.ipynb_checkpoints/
+
+# --- Node (si se agrega otro frontend) ---
+node_modules/
+
+# --- Temporales ---
+*.tmp
+*.bak

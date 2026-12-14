@@ -1,0 +1,53 @@
+# Contexto de build de la API (la raíz del repo).
+# Este archivo NO es para el frontend: ese usa frontend/.dockerignore.
+
+# Git / editor
+.git
+.gitignore
+.vscode
+.idea
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secretos
+.env
+.env.*
+*.key
+*.pem
+credenciales.json
+
+# Entornos y cachés
+venv
+.venv
+env
+frontend
+__pycache__
+*.py[cod]
+*.egg-info
+.pytest_cache
+.mypy_cache
+.ruff_cache
+.tox
+.coverage
+htmlcov
+
+# RAG / runtime
+chroma_db
+logs
+*.jsonl
+*.log
+*.db
+*.sqlite3
+
+# No hacen falta en la imagen de la API
+tests
+README.md
+DOCKER.md
+.python-version
+compose.override.yml
+
+# Documentación: solo el corpus
+docs/*
+!docs/corpus
+!docs/corpus/**
